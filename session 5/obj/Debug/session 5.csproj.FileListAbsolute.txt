@@ -1,0 +1,7 @@
+C:\Users\HP\source\repos\session 5\session 5\bin\Debug\session 5.exe.config
+C:\Users\HP\source\repos\session 5\session 5\bin\Debug\session 5.exe
+C:\Users\HP\source\repos\session 5\session 5\bin\Debug\session 5.pdb
+C:\Users\HP\source\repos\session 5\session 5\obj\Debug\session 5.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\session 5\session 5\obj\Debug\session 5.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\session 5\session 5\obj\Debug\session 5.exe
+C:\Users\HP\source\repos\session 5\session 5\obj\Debug\session 5.pdb
